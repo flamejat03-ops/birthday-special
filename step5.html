@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Future Airforce Officer ✈️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            background: linear-gradient(to bottom, #000428, #004e92);
+            overflow-y: scroll;
+        }
+
+        /* ✈️ Jet */
+        .jet {
+            position: fixed;
+            top: 10%;
+            left: -100px;
+            font-size: 40px;
+            animation: fly 10s linear infinite;
+        }
+
+        @keyframes fly {
+            0% { left: -100px; }
+            100% { left: 110%; }
+        }
+
+        /* 🌟 Stars */
+        .star {
+            position: fixed;
+            width: 2px;
+            height: 2px;
+            background: white;
+            animation: blink 2s infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0.3; }
+        }
+
+        /* Sections */
+        .section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .content {
+            max-width: 650px;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #00c6ff;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.9;
+            font-weight: 500;
+        }
+
+        .highlight {
+            color: #00c6ff;
+            font-weight: bold;
+        }
+
+        .line {
+            height: 2px;
+            margin: 20px auto;
+            width: 60%;
+            background: linear-gradient(to right, transparent, #00c6ff, transparent);
+        }
+
+        /* 🎵 hidden audio */
+        audio {
+            display: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- 🎵 AUTO SONG -->
+<audio autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="jet">✈️</div>
+
+<script>
+/* stars */
+for (let i = 0; i < 80; i++) {
+    let star = document.createElement("div");
+    star.classList.add("star");
+    star.style.top = Math.random() * 100 + "vh";
+    star.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(star);
+}
+</script>
+
+<!-- SECTION 1 -->
+<div class="section">
+    <div class="content">
+        <h1>Happy Birthday Khushi 💖</h1>
+        <div class="line"></div>
+        <p>
+            Today is not just a birthday...  
+            today is the day of a <span class="highlight">future Airforce officer</span> ✈️
+        </p>
+    </div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section">
+    <div class="content">
+        <p>
+            You are not just an ordinary girl...  
+            you understand <span class="highlight">discipline, strength, and sacrifice</span> 💯
+        </p>
+    </div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section">
+    <div class="content">
+        <p>
+            One day you will fly high ✈️  
+            and make everyone proud 😌  
+
+            Because you have the <span class="highlight">courage to chase your dreams</span>
+        </p>
+    </div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section">
+    <div class="content">
+        <h1>Indian Armed Forces 🇮🇳</h1>
+        <div class="line"></div>
+        <p>
+            <span class="highlight">"Touch the Sky with Glory"</span> ✈️  
+
+            <br><br>
+
+            <span class="highlight">"Service Before Self"</span> 🇮🇳  
+
+            <br><br>
+
+            <span class="highlight">"The More You Sweat in Peace, The Less You Bleed in War"</span> 💯  
+        </p>
+    </div>
+</div>
+
+<!-- FINAL -->
+<div class="section">
+    <div class="content">
+        <h1>Future Airforce Officer ✈️</h1>
+        <div class="line"></div>
+        <p>
+            No matter what happens...  
+            <span class="highlight">you will make it</span> 😏  
+
+            Happy Birthday once again Khushi 💖  
+            <br><br>
+            <span class="highlight">I always knew you would do it 💙</span>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

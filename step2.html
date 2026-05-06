@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hmm 😏</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: url("bg.jpg") no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        /* 🌧 Rain drops */
+        .rain {
+            position: absolute;
+            width: 2px;
+            height: 20px;
+            background: rgba(255,255,255,0.4);
+            animation: rainFall linear infinite;
+        }
+
+        @keyframes rainFall {
+            0% { transform: translateY(-100vh); }
+            100% { transform: translateY(100vh); }
+        }
+
+        /* ✨ FULL GLASS BOX */
+        .box {
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+
+            padding: 40px;
+            border-radius: 25px;
+
+            border: 1px solid rgba(255,255,255,0.3);
+            box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+
+            z-index: 2;
+        }
+
+        h1, p {
+            color: white;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .next {
+            background: #ff4d88;
+            color: white;
+        }
+
+        .tease {
+            background: rgba(255,255,255,0.7);
+        }
+
+        /* 🧸 Teddy */
+        .teddy {
+            position: absolute;
+            bottom: 10px;
+            right: 20px;
+            font-size: 60px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Wait wait 😜</h1>
+    <p id="text">Itna jaldi kya hai... ready ho na? 😏</p>
+
+    <button class="next" onclick="next()">Haan jaldi dikha 😄</button>
+    <button class="tease" onclick="changeText()">Nahi suspense chahiye 😆</button>
+</div>
+
+<div class="teddy">🧸</div>
+
+<script>
+    function next() {
+        window.location.href = "step3.html";
+    }
+
+    function changeText() {
+        let messages = [
+            "Accha ji 😏 thoda patience bhi rakh lo",
+            "Itni curiosity... cute hai 😄",
+            "Bas bas aa raha hai surprise 😆",
+            "Zyada wait karaya to gussa ho jaogi kya? 😜"
+        ];
+        let random = Math.floor(Math.random() * messages.length);
+        document.getElementById("text").innerHTML = messages[random];
+    }
+
+    /* 🌧 Rain generator */
+    function createRain() {
+        const rain = document.createElement("div");
+        rain.classList.add("rain");
+
+        rain.style.left = Math.random() * 100 + "vw";
+        rain.style.animationDuration = (Math.random() * 1 + 0.5) + "s";
+
+        document.body.appendChild(rain);
+
+        setTimeout(() => {
+            rain.remove();
+        }, 2000);
+    }
+
+    setInterval(createRain, 50);
+</script>
+
+</body>
+</html>
